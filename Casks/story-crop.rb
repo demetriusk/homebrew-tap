@@ -1,6 +1,6 @@
 cask "story-crop" do
   version "1.0"
-  sha256 "ed87f2e728f92ae55845eb1dbc9a381d3864178572930d036c11363c4e7cf439"
+  sha256 "37e8408bd20646c15c0c8f5a18831ba9741d163c987ec9969d95de59d759aa95"
 
   url "https://github.com/demetriusk/story-crop/releases/download/v#{version}/story-crop.zip"
   name "Story Crop"
